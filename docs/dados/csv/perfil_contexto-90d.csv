@@ -1,41 +1,41 @@
 ﻿periodo_dias,gerado_em_utc,grupo,categoria,respostas
-90,2026-11-29T07:21:10.197639+00:00,perfil,idoso,0
-90,2026-11-29T07:21:10.197639+00:00,perfil,gestante,0
-90,2026-11-29T07:21:10.197639+00:00,perfil,crianca,0
-90,2026-11-29T07:21:10.197639+00:00,perfil,doenca_respiratoria,8
-90,2026-11-29T07:21:10.197639+00:00,perfil,doenca_cardiaca,1
-90,2026-11-29T07:21:10.197639+00:00,exposicao,under1h,24
-90,2026-11-29T07:21:10.197639+00:00,exposicao,between1and4h,9
-90,2026-11-29T07:21:10.197639+00:00,exposicao,over4h,4
-90,2026-11-29T07:21:10.197639+00:00,contexto:local,(total que respondeu),37
-90,2026-11-29T07:21:10.197639+00:00,contexto:local,ar_livre,1
-90,2026-11-29T07:21:10.197639+00:00,contexto:local,casa_janelas_abertas,9
-90,2026-11-29T07:21:10.197639+00:00,contexto:local,casa_janelas_fechadas,27
-90,2026-11-29T07:21:10.197639+00:00,contexto:fumaca_visivel,(total que respondeu),36
-90,2026-11-29T07:21:10.197639+00:00,contexto:fumaca_visivel,nao,9
-90,2026-11-29T07:21:10.197639+00:00,contexto:fumaca_visivel,sim,27
-90,2026-11-29T07:21:10.197639+00:00,contexto:mascara,(total que respondeu),36
-90,2026-11-29T07:21:10.197639+00:00,contexto:mascara,cirurgica_pano,3
-90,2026-11-29T07:21:10.197639+00:00,contexto:mascara,nao,23
-90,2026-11-29T07:21:10.197639+00:00,contexto:mascara,nao_saiu,8
-90,2026-11-29T07:21:10.197639+00:00,contexto:mascara,pff2_n95,2
-90,2026-11-29T07:21:10.197639+00:00,contexto:atividade_fisica_ar_livre,(total que respondeu),36
-90,2026-11-29T07:21:10.197639+00:00,contexto:atividade_fisica_ar_livre,nao,35
-90,2026-11-29T07:21:10.197639+00:00,contexto:atividade_fisica_ar_livre,sim,1
-90,2026-11-29T07:21:10.197639+00:00,contexto:ar_filtrado,(total que respondeu),33
-90,2026-11-29T07:21:10.197639+00:00,contexto:ar_filtrado,nao,12
-90,2026-11-29T07:21:10.197639+00:00,contexto:ar_filtrado,sim,21
-90,2026-11-29T07:21:10.197639+00:00,contexto:trabalho_ar_livre,(total que respondeu),35
-90,2026-11-29T07:21:10.197639+00:00,contexto:trabalho_ar_livre,nao,33
-90,2026-11-29T07:21:10.197639+00:00,contexto:trabalho_ar_livre,sim,2
-90,2026-11-29T07:21:10.197639+00:00,contexto:imunologica,(total que respondeu),36
-90,2026-11-29T07:21:10.197639+00:00,contexto:imunologica,nao,34
-90,2026-11-29T07:21:10.197639+00:00,contexto:imunologica,sim,2
-90,2026-11-29T07:21:10.197639+00:00,contexto:medicacao_a_mao,(total que respondeu),26
-90,2026-11-29T07:21:10.197639+00:00,contexto:medicacao_a_mao,nao,26
-90,2026-11-29T07:21:10.197639+00:00,contexto:medicacao_nao_alivia,(total que respondeu),21
-90,2026-11-29T07:21:10.197639+00:00,contexto:medicacao_nao_alivia,nao,14
-90,2026-11-29T07:21:10.197639+00:00,contexto:medicacao_nao_alivia,sim,7
-90,2026-11-29T07:21:10.197639+00:00,contexto:piorando,(total que respondeu),28
-90,2026-11-29T07:21:10.197639+00:00,contexto:piorando,nao,16
-90,2026-11-29T07:21:10.197639+00:00,contexto:piorando,sim,12
+90,2026-11-29T20:28:22.898564+00:00,perfil,idoso,0
+90,2026-11-29T20:28:22.898564+00:00,perfil,gestante,0
+90,2026-11-29T20:28:22.898564+00:00,perfil,crianca,0
+90,2026-11-29T20:28:22.898564+00:00,perfil,doenca_respiratoria,8
+90,2026-11-29T20:28:22.898564+00:00,perfil,doenca_cardiaca,1
+90,2026-11-29T20:28:22.898564+00:00,exposicao,under1h,24
+90,2026-11-29T20:28:22.898564+00:00,exposicao,between1and4h,9
+90,2026-11-29T20:28:22.898564+00:00,exposicao,over4h,4
+90,2026-11-29T20:28:22.898564+00:00,contexto:local,(total que respondeu),37
+90,2026-11-29T20:28:22.898564+00:00,contexto:local,ar_livre,1
+90,2026-11-29T20:28:22.898564+00:00,contexto:local,casa_janelas_abertas,9
+90,2026-11-29T20:28:22.898564+00:00,contexto:local,casa_janelas_fechadas,27
+90,2026-11-29T20:28:22.898564+00:00,contexto:fumaca_visivel,(total que respondeu),36
+90,2026-11-29T20:28:22.898564+00:00,contexto:fumaca_visivel,nao,9
+90,2026-11-29T20:28:22.898564+00:00,contexto:fumaca_visivel,sim,27
+90,2026-11-29T20:28:22.898564+00:00,contexto:mascara,(total que respondeu),36
+90,2026-11-29T20:28:22.898564+00:00,contexto:mascara,cirurgica_pano,3
+90,2026-11-29T20:28:22.898564+00:00,contexto:mascara,nao,23
+90,2026-11-29T20:28:22.898564+00:00,contexto:mascara,nao_saiu,8
+90,2026-11-29T20:28:22.898564+00:00,contexto:mascara,pff2_n95,2
+90,2026-11-29T20:28:22.898564+00:00,contexto:atividade_fisica_ar_livre,(total que respondeu),36
+90,2026-11-29T20:28:22.898564+00:00,contexto:atividade_fisica_ar_livre,nao,35
+90,2026-11-29T20:28:22.898564+00:00,contexto:atividade_fisica_ar_livre,sim,1
+90,2026-11-29T20:28:22.898564+00:00,contexto:ar_filtrado,(total que respondeu),33
+90,2026-11-29T20:28:22.898564+00:00,contexto:ar_filtrado,nao,12
+90,2026-11-29T20:28:22.898564+00:00,contexto:ar_filtrado,sim,21
+90,2026-11-29T20:28:22.898564+00:00,contexto:trabalho_ar_livre,(total que respondeu),35
+90,2026-11-29T20:28:22.898564+00:00,contexto:trabalho_ar_livre,nao,33
+90,2026-11-29T20:28:22.898564+00:00,contexto:trabalho_ar_livre,sim,2
+90,2026-11-29T20:28:22.898564+00:00,contexto:imunologica,(total que respondeu),36
+90,2026-11-29T20:28:22.898564+00:00,contexto:imunologica,nao,34
+90,2026-11-29T20:28:22.898564+00:00,contexto:imunologica,sim,2
+90,2026-11-29T20:28:22.898564+00:00,contexto:medicacao_a_mao,(total que respondeu),26
+90,2026-11-29T20:28:22.898564+00:00,contexto:medicacao_a_mao,nao,26
+90,2026-11-29T20:28:22.898564+00:00,contexto:medicacao_nao_alivia,(total que respondeu),21
+90,2026-11-29T20:28:22.898564+00:00,contexto:medicacao_nao_alivia,nao,14
+90,2026-11-29T20:28:22.898564+00:00,contexto:medicacao_nao_alivia,sim,7
+90,2026-11-29T20:28:22.898564+00:00,contexto:piorando,(total que respondeu),28
+90,2026-11-29T20:28:22.898564+00:00,contexto:piorando,nao,16
+90,2026-11-29T20:28:22.898564+00:00,contexto:piorando,sim,12
