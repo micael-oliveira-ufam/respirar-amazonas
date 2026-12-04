@@ -1,6 +1,2 @@
 ﻿periodo_dias,gerado_em_utc,lat_aprox_1km,lon_aprox_1km,respostas,pior_nivel_id,pior_nivel
-7,2026-12-03T07:09:39.668306+00:00,-3.09,-60.03,1,high,Alto
-7,2026-12-03T07:09:39.668306+00:00,-3.06,-59.97,1,low,Baixo
-7,2026-12-03T07:09:39.668306+00:00,-3.02,-60.03,1,emergency,Procure atendimento
-7,2026-12-03T07:09:39.668306+00:00,-3.01,-59.97,1,high,Alto
-7,2026-12-03T07:09:39.668306+00:00,-2.62,-60.04,1,moderate,Moderado
+7,2026-12-04T07:52:38.727279+00:00,-2.62,-60.04,1,moderate,Moderado
