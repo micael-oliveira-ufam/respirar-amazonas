@@ -1,9 +1,9 @@
 ﻿periodo_dias,gerado_em_utc,grupo,categoria,respostas
-1,2026-12-10T14:25:40.360324+00:00,perfil,idoso,0
-1,2026-12-10T14:25:40.360324+00:00,perfil,gestante,0
-1,2026-12-10T14:25:40.360324+00:00,perfil,crianca,0
-1,2026-12-10T14:25:40.360324+00:00,perfil,doenca_respiratoria,0
-1,2026-12-10T14:25:40.360324+00:00,perfil,doenca_cardiaca,0
-1,2026-12-10T14:25:40.360324+00:00,exposicao,under1h,0
-1,2026-12-10T14:25:40.360324+00:00,exposicao,between1and4h,0
-1,2026-12-10T14:25:40.360324+00:00,exposicao,over4h,0
+1,2026-12-11T09:13:13.239002+00:00,perfil,idoso,0
+1,2026-12-11T09:13:13.239002+00:00,perfil,gestante,0
+1,2026-12-11T09:13:13.239002+00:00,perfil,crianca,0
+1,2026-12-11T09:13:13.239002+00:00,perfil,doenca_respiratoria,0
+1,2026-12-11T09:13:13.239002+00:00,perfil,doenca_cardiaca,0
+1,2026-12-11T09:13:13.239002+00:00,exposicao,under1h,0
+1,2026-12-11T09:13:13.239002+00:00,exposicao,between1and4h,0
+1,2026-12-11T09:13:13.239002+00:00,exposicao,over4h,0
