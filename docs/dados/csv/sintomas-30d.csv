@@ -1,12 +1,12 @@
 ﻿periodo_dias,gerado_em_utc,sintoma_id,sintoma,relatos,percentual_das_respostas,leve,moderado,intenso,gravidade_media_0a3
-30,2026-12-26T05:48:47.166410+00:00,fatigue,Cansaço fora do normal,12,85.7,6,1,5,1.92
-30,2026-12-26T05:48:47.166410+00:00,nose,Coriza ou nariz irritado,12,85.7,3,8,1,1.83
-30,2026-12-26T05:48:47.166410+00:00,throat,Irritação ou dor na garganta,11,78.6,4,6,1,1.73
-30,2026-12-26T05:48:47.166410+00:00,headache,Dor de cabeça,10,71.4,2,3,5,2.3
-30,2026-12-26T05:48:47.166410+00:00,cough,Tosse,9,64.3,6,3,0,1.33
-30,2026-12-26T05:48:47.166410+00:00,eyes,"Olhos ardendo, vermelhos ou lacrimejando",9,64.3,4,3,2,1.78
-30,2026-12-26T05:48:47.166410+00:00,dizzy,Tontura ou confusão,8,57.1,5,2,1,1.5
-30,2026-12-26T05:48:47.166410+00:00,dyspnea,Falta de ar,4,28.6,3,1,0,1.25
-30,2026-12-26T05:48:47.166410+00:00,chest,Aperto ou dor no peito,2,14.3,2,0,0,1.0
-30,2026-12-26T05:48:47.166410+00:00,wheeze,Chiado no peito,2,14.3,1,1,0,1.5
-30,2026-12-26T05:48:47.166410+00:00,palpitation,Palpitações ou batimentos irregulares,1,7.1,1,0,0,1.0
+30,2026-12-26T12:57:31.311070+00:00,fatigue,Cansaço fora do normal,11,84.6,5,1,5,2.0
+30,2026-12-26T12:57:31.311070+00:00,nose,Coriza ou nariz irritado,11,84.6,3,7,1,1.82
+30,2026-12-26T12:57:31.311070+00:00,throat,Irritação ou dor na garganta,10,76.9,3,6,1,1.8
+30,2026-12-26T12:57:31.311070+00:00,headache,Dor de cabeça,9,69.2,2,2,5,2.33
+30,2026-12-26T12:57:31.311070+00:00,cough,Tosse,8,61.5,5,3,0,1.38
+30,2026-12-26T12:57:31.311070+00:00,dizzy,Tontura ou confusão,8,61.5,5,2,1,1.5
+30,2026-12-26T12:57:31.311070+00:00,eyes,"Olhos ardendo, vermelhos ou lacrimejando",8,61.5,3,3,2,1.88
+30,2026-12-26T12:57:31.311070+00:00,dyspnea,Falta de ar,3,23.1,2,1,0,1.33
+30,2026-12-26T12:57:31.311070+00:00,chest,Aperto ou dor no peito,2,15.4,2,0,0,1.0
+30,2026-12-26T12:57:31.311070+00:00,palpitation,Palpitações ou batimentos irregulares,1,7.7,1,0,0,1.0
+30,2026-12-26T12:57:31.311070+00:00,wheeze,Chiado no peito,1,7.7,0,1,0,2.0
