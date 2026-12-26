@@ -1,5 +1,5 @@
 ﻿periodo_dias,gerado_em_utc,nivel_id,nivel,respostas
-30,2026-12-25T22:50:19.885082+00:00,low,Baixo,5
-30,2026-12-25T22:50:19.885082+00:00,moderate,Moderado,5
-30,2026-12-25T22:50:19.885082+00:00,high,Alto,5
-30,2026-12-25T22:50:19.885082+00:00,emergency,Procure atendimento,2
+30,2026-12-26T05:48:47.166410+00:00,low,Baixo,4
+30,2026-12-26T05:48:47.166410+00:00,moderate,Moderado,5
+30,2026-12-26T05:48:47.166410+00:00,high,Alto,4
+30,2026-12-26T05:48:47.166410+00:00,emergency,Procure atendimento,1
